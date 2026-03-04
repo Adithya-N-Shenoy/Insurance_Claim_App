@@ -1,0 +1,10 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Build folders
+dist/
+build/
+
+# Environment files
+.env
